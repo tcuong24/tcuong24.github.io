@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+/* Use the `.dark` class managed by ThemeProvider instead of system-only dark mode. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-heading: 'Manrope', sans-serif;
+    --font-body: 'Be Vietnam Pro', sans-serif;
+
+    --background: #ffffff;
+    --background-secondary: #f8fafc;
+    --card: #ffffff;
+    --foreground: #0f172a;
+    --muted-foreground: #64748b;
+
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+
+    --border: #e2e8f0;
+  }
+
+  .dark {
+    --background: #020617;
+    --background-secondary: #0f172a;
+    --card: rgba(15, 23, 42, 0.7);
+    --foreground: #f8fafc;
+    --muted-foreground: #94a3b8;
+
+    --primary: #60a5fa;
+    --primary-hover: #93c5fd;
+
+    --border: #1e293b;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+}
+
+/* Typography Font Classes */
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+/* Reduced Motion Accessibility Requirement */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
