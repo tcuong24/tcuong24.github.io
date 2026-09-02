@@ -70,24 +70,30 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project,
 
             {/* Quick Links */}
             <div className="flex flex-wrap items-center gap-3">
-              <a
-                href={project.demoUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex h-11 items-center gap-2 rounded-xl bg-blue-600 px-5 font-body text-sm font-semibold text-white hover:bg-blue-700 transition-all shadow-xs"
-              >
-                <ExternalLink className="w-4 h-4" />
-                <span>{language === 'vi' ? 'Xem Live Demo' : 'View Live Demo'}</span>
-              </a>
-              <a
-                href={project.githubUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex h-11 items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 font-body text-sm font-semibold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800 transition-all"
-              >
-                <GithubIcon className="w-4 h-4 text-blue-600 dark:text-blue-400" />
-                <span>{language === 'vi' ? 'Mã nguồn GitHub' : 'Source Code'}</span>
-              </a>
+              {project.demoUrl && (
+
+                <a
+                  href={project.demoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex h-11 items-center gap-2 rounded-xl bg-blue-600 px-5 font-body text-sm font-semibold text-white hover:bg-blue-700 transition-all shadow-xs"
+                >
+                  <ExternalLink className="w-4 h-4" />
+                  <span>{language === 'vi' ? 'Xem Live Demo' : 'View Live Demo'}</span>
+                </a>
+              )}
+              {project.githubUrl && (
+                <a
+                  href={project.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex h-11 items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 font-body text-sm font-semibold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800 transition-all"
+                >
+                  <GithubIcon className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+                  <span>{language === 'vi' ? 'Mã nguồn GitHub' : 'Source Code'}</span>
+                </a>
+              )}
+
             </div>
 
             {/* Problem & Role Grid */}
