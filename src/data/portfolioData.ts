@@ -123,7 +123,6 @@ export const PORTFOLIO_DATA = {
     stats: [
       { number: "4", label: { vi: "Dự án thực tế", en: "Core Projects" } },
       { number: "800", label: { vi: "Điểm TOEIC", en: "TOEIC Score" } },
-      { number: "100%", label: { vi: "Đam mê học hỏi", en: "Commitment" } },
     ],
   },
   aboutMe: {
@@ -204,68 +203,12 @@ My goal is to advance as a professional Fullstack Developer capable of mastering
   ] as SkillCategory[],
 
   projects: [
-    {
-      id: "design-system-analyzer",
-      title: "Automated Design System Analyzer",
-      category: "Backend",
-      image: "/project-design-system-analyzer.png",
-      featured: true,
-      description: {
-        vi: "Nền tảng tự động quét website, phân tích design system và phát hiện các điểm thiếu nhất quán về màu sắc, typography, spacing, component và accessibility.",
-        en: "A platform that automatically scans websites, analyzes their design systems, and detects inconsistencies in color, typography, spacing, components, and accessibility.",
-      },
-      problem: {
-        vi: "Việc kiểm tra thủ công tính nhất quán của giao diện trên nhiều trang tốn thời gian, khó mở rộng và dễ bỏ sót các lỗi thiết kế hoặc accessibility.",
-        en: "Manually auditing UI consistency across many pages is time-consuming, difficult to scale, and prone to missing design or accessibility issues.",
-      },
-      role: {
-        vi: "Backend Developer",
-        en: "Backend Developer",
-      },
-      features: {
-        vi: [
-          "Tự động thu thập và phân tích giao diện website bằng Playwright",
-          "Trích xuất màu sắc, typography, spacing và UI component thành design tokens",
-          "Phát hiện các điểm không nhất quán và lỗi accessibility trên nhiều trang",
-          "Xử lý tác vụ phân tích nền bất đồng bộ bằng RabbitMQ",
-          "Dashboard trực quan hóa điểm chất lượng và báo cáo vấn đề theo nhóm",
-        ],
-        en: [
-          "Automated website crawling and UI analysis with Playwright",
-          "Extraction of colors, typography, spacing, and components into design tokens",
-          "Detection of cross-page inconsistencies and accessibility issues",
-          "Asynchronous background analysis jobs powered by RabbitMQ",
-          "Dashboard visualizing quality scores and categorized audit findings",
-        ],
-      },
-      challenges: {
-        vi: "Chuẩn hóa dữ liệu giao diện thu thập từ nhiều cấu trúc DOM khác nhau và điều phối pipeline phân tích đa ngôn ngữ ổn định qua hàng đợi thông điệp.",
-        en: "Normalizing UI data from diverse DOM structures and reliably orchestrating a polyglot analysis pipeline through message queues.",
-      },
-      techStack: [
-        "Java",
-        "Spring Boot",
-        "React",
-        "TypeScript",
-        "Playwright",
-        "Node.js",
-        "Python",
-        "MongoDB",
-        "RabbitMQ",
-        "Docker",
-      ],
-      githubUrl: "https://github.com/tcuong24",
-      demoUrl: "https://ui-maker-five.vercel.app",
-      status: {
-        vi: "Đã hoàn thành (Live Demo)",
-        en: "Completed (Live Demo)",
-      },
-    },
+   
     {
       id: "cv-builder",
       title: "Online CV Builder Platform",
       category: "Fullstack",
-      image: "/project-cv-builder.png",
+      image: "/project-cv-online.png",
       featured: true,
       description: {
         vi: "Nền tảng tạo CV trực tuyến tích hợp Google Gemini AI để tự động phân tích dữ liệu người dùng, gợi ý nội dung chuyên nghiệp và xuất PDF chất lượng cao.",
@@ -301,7 +244,7 @@ My goal is to advance as a professional Fullstack Developer capable of mastering
       },
       techStack: ["Next.js", "NestJS", "PostgreSQL", "Prisma ORM", "JWT", "Puppeteer"],
       githubUrl: "https://github.com",
-      demoUrl: "https://cvvision.netlify.app",
+      demoUrl: "https://cvision.io.vn",
       status: {
         vi: "Đã hoàn thành (Live Demo)",
         en: "Completed (Live Demo)",
@@ -423,6 +366,63 @@ My goal is to advance as a professional Fullstack Developer capable of mastering
       },
       githubUrl: "https://github.com",
       demoUrl: "https://email-assistant-orcin-eta.vercel.app/inbox",
+      status: {
+        vi: "Đã hoàn thành",
+        en: "Completed",
+      },
+      
+    },
+     {
+      id: "design-system-analyzer",
+      title: "Automated Design System Analyzer",
+      category: "Backend",
+      image: "/project-design-system-analyzer.png",
+      featured: true,
+      description: {
+        vi: "Nền tảng tự động quét website, phân tích design system và phát hiện các điểm thiếu nhất quán về màu sắc, typography, spacing, component và accessibility.",
+        en: "A platform that automatically scans websites, analyzes their design systems, and detects inconsistencies in color, typography, spacing, components, and accessibility.",
+      },
+      problem: {
+        vi: "Việc kiểm tra thủ công tính nhất quán của giao diện trên nhiều trang tốn thời gian, khó mở rộng và dễ bỏ sót các lỗi thiết kế hoặc accessibility.",
+        en: "Manually auditing UI consistency across many pages is time-consuming, difficult to scale, and prone to missing design or accessibility issues.",
+      },
+      role: {
+        vi: "Backend Developer",
+        en: "Backend Developer",
+      },
+      features: {
+        vi: [
+          "Tự động thu thập và phân tích giao diện website bằng Playwright",
+          "Trích xuất màu sắc, typography, spacing và UI component thành design tokens",
+          "Phát hiện các điểm không nhất quán và lỗi accessibility trên nhiều trang",
+          "Xử lý tác vụ phân tích nền bất đồng bộ bằng RabbitMQ",
+          "Dashboard trực quan hóa điểm chất lượng và báo cáo vấn đề theo nhóm",
+        ],
+        en: [
+          "Automated website crawling and UI analysis with Playwright",
+          "Extraction of colors, typography, spacing, and components into design tokens",
+          "Detection of cross-page inconsistencies and accessibility issues",
+          "Asynchronous background analysis jobs powered by RabbitMQ",
+          "Dashboard visualizing quality scores and categorized audit findings",
+        ],
+      },
+      challenges: {
+        vi: "Chuẩn hóa dữ liệu giao diện thu thập từ nhiều cấu trúc DOM khác nhau và điều phối pipeline phân tích đa ngôn ngữ ổn định qua hàng đợi thông điệp.",
+        en: "Normalizing UI data from diverse DOM structures and reliably orchestrating a polyglot analysis pipeline through message queues.",
+      },
+      techStack: [
+        "Java",
+        "Spring Boot",
+        "React",
+        "TypeScript",
+        "Playwright",
+        "Node.js",
+        "Python",
+        "MongoDB",
+        "RabbitMQ",
+        "Docker",
+      ],
+      githubUrl: "https://github.com/tcuong24/ui-maker",
       status: {
         vi: "Đã hoàn thành",
         en: "Completed",
