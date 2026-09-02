@@ -2,17 +2,17 @@ import React, { useState } from 'react';
 import confetti from 'canvas-confetti';
 import { PORTFOLIO_DATA } from '../data/portfolioData';
 import { useLanguage } from '../context/useLanguage';
-import { Phone, MapPin, Send, Copy, Check, FileText } from 'lucide-react';
+import { Phone, MapPin, Send, Copy, Check } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './Icons';
 import { Container } from './ui/Container';
 import { SectionHeading } from './ui/SectionHeading';
 import { Button } from './ui/Button';
 
 interface ContactProps {
-  onOpenCvModal: () => void;
+  onOpenCvModal?: () => void;
 }
 
-export const Contact: React.FC<ContactProps> = ({ onOpenCvModal }) => {
+export const Contact: React.FC<ContactProps> = () => {
   const { language } = useLanguage();
   const info = PORTFOLIO_DATA.personalInfo;
 
@@ -125,14 +125,9 @@ export const Contact: React.FC<ContactProps> = ({ onOpenCvModal }) => {
 
             </div>
 
-            {/* CV & Social Links */}
-            <div className="rounded-2xl border border-slate-200 bg-white p-5 md:p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900 space-y-4">
-              <Button onClick={onOpenCvModal} variant="primary" className="w-full">
-                <FileText className="w-4 h-4" />
-                <span>{language === 'vi' ? 'Xem & Tải File CV PDF' : 'View & Download CV PDF'}</span>
-              </Button>
-
-              <div className="flex items-center justify-center gap-4 pt-2">
+            {/* Social Links */}
+            <div className="rounded-2xl border border-slate-200 bg-white p-5 md:p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
+              <div className="flex items-center justify-center gap-4">
                 <a
                   href={info.github}
                   target="_blank"

@@ -5,7 +5,7 @@ import {
   useScroll,
   useMotionValueEvent,
 } from "motion/react";
-import { Globe, FileText, Menu, X, Code2 } from "lucide-react";
+import { Globe, Menu, X, Code2 } from "lucide-react";
 import { useLanguage } from "../context/useLanguage";
 import { Container } from "./ui/Container";
 import { ThemeToggle } from "./ui/ThermeToggle";
@@ -13,10 +13,10 @@ import { useTheme } from "../context/useTheme";
 import avatar from "../assets/avatar.png";
 
 interface NavbarProps {
-  onOpenCvModal: () => void;
+  onOpenCvModal?: () => void;
 }
 
-export const Navbar: React.FC<NavbarProps> = ({ onOpenCvModal }) => {
+export const Navbar: React.FC<NavbarProps> = () => {
   const { language, toggleLanguage } = useLanguage();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const { theme, toggleTheme } = useTheme();
@@ -129,15 +129,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCvModal }) => {
             <span className="uppercase">{language}</span>
           </button>
 
-          {/* View Resume Button */}
-          <button
-            onClick={onOpenCvModal}
-            className="hidden sm:inline-flex h-9 items-center gap-1.5 rounded-xl bg-blue-600 px-4 font-body text-xs font-semibold text-white hover:bg-blue-700 transition-all cursor-pointer shadow-xs"
-          >
-            <FileText className="w-3.5 h-3.5" />
-            <span>{language === "vi" ? "Xem CV" : "View Resume"}</span>
-          </button>
-
           {/* Mobile Menu Toggle */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -173,18 +164,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCvModal }) => {
                   {link.label}
                 </a>
               ))}
-              <div className="pt-2 border-t border-slate-200 dark:border-slate-800">
-                <button
-                  onClick={() => {
-                    setMobileMenuOpen(false);
-                    onOpenCvModal();
-                  }}
-                  className="w-full flex h-10 items-center justify-center gap-2 rounded-xl bg-blue-600 font-body text-xs font-semibold text-white"
-                >
-                  <FileText className="w-4 h-4" />
-                  <span>{language === "vi" ? "Xem CV" : "View Resume"}</span>
-                </button>
-              </div>
+
             </Container>
           </motion.div>
         )}

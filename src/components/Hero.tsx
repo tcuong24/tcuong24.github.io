@@ -2,16 +2,16 @@ import React from "react";
 import { motion } from "motion/react";
 import { PORTFOLIO_DATA } from "../data/portfolioData";
 import { useLanguage } from "../context/useLanguage";
-import { FileText, ArrowRight, Mail, Sparkles, MapPin } from "lucide-react";
+import { ArrowRight, Mail, Sparkles, MapPin } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "./Icons";
 import { Container } from "./ui/Container";
 import { Button } from "./ui/Button";
 
 interface HeroProps {
-  onOpenCvModal: () => void;
+  onOpenCvModal?: () => void;
 }
 
-export const Hero: React.FC<HeroProps> = ({ onOpenCvModal }) => {
+export const Hero: React.FC<HeroProps> = () => {
   const { language } = useLanguage();
   const info = PORTFOLIO_DATA.personalInfo;
 
@@ -92,13 +92,6 @@ export const Hero: React.FC<HeroProps> = ({ onOpenCvModal }) => {
                   {language === "vi" ? "Xem dự án nổi bật" : "Explore Projects"}
                 </span>
                 <ArrowRight className="w-4 h-4" />
-              </Button>
-
-              <Button onClick={onOpenCvModal} variant="secondary">
-                <FileText className="w-4 h-4 text-blue-600 dark:text-blue-400" />
-                <span>
-                  {language === "vi" ? "Xem & Tải CV" : "View & Download CV"}
-                </span>
               </Button>
 
               <a
