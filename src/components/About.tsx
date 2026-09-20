@@ -86,7 +86,7 @@ export const About: React.FC = () => {
               </div>
               <div className="p-3.5 rounded-xl border border-slate-200 bg-slate-50 dark:border-slate-800 dark:bg-slate-950/60">
                 <span className="block font-body text-xs font-semibold text-slate-500 dark:text-slate-400">BACKEND</span>
-                <span className="font-heading text-sm font-bold text-indigo-600 dark:text-indigo-400">Node & Spring Boot</span>
+                <span className="font-heading text-sm font-bold text-indigo-600 dark:text-indigo-400">Node.js & NestJS</span>
               </div>
               <div className="p-3.5 rounded-xl border border-slate-200 bg-slate-50 dark:border-slate-800 dark:bg-slate-950/60 col-span-2 sm:col-span-1">
                 <span className="block font-body text-xs font-semibold text-slate-500 dark:text-slate-400">DATABASE</span>

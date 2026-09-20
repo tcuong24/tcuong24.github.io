@@ -69,12 +69,13 @@ export const Hero: React.FC<HeroProps> = () => {
             {/* Tech Tags */}
             <div className="flex flex-wrap gap-2">
               {[
-                "React",
-                "Next.js",
-                "Node.js",
-                "Spring Boot",
                 "TypeScript",
+                "Next.js",
+                "React",
+                "Node.js",
+                "NestJS",
                 "PostgreSQL",
+                "Docker",
               ].map((tech) => (
                 <span
                   key={tech}
@@ -162,7 +163,7 @@ export const Hero: React.FC<HeroProps> = () => {
 
               <div className="relative mt-7">
                 <span className="font-body text-xs font-bold uppercase tracking-[0.18em] text-blue-600 dark:text-blue-400">
-                  Fullstack Developer
+                  Fresher Software Engineer
                 </span>
 
                 <h3 className="mt-3 font-heading text-2xl font-bold leading-tight text-slate-900 dark:text-white">
@@ -173,8 +174,8 @@ export const Hero: React.FC<HeroProps> = () => {
 
                 <p className="mt-3 font-body text-sm leading-7 text-slate-600 dark:text-slate-400">
                   {language === 'vi'
-                    ? 'Tập trung vào trải nghiệm người dùng, kiến trúc rõ ràng, hiệu năng và khả năng bảo trì.'
-                    : 'Focused on user experience, clean architecture, performance, and maintainability.'}
+                    ? 'Tập trung vào kiểm thử tự động, chất lượng code, kiến trúc rõ ràng và khả năng mở rộng.'
+                    : 'Focused on automated testing, code quality, clean architecture, and scalability.'}
                 </p>
               </div>
 
@@ -184,7 +185,7 @@ export const Hero: React.FC<HeroProps> = () => {
                 </span>
 
                 <div className="mt-3 flex flex-wrap gap-2">
-                  {['React', 'Next.js', 'TypeScript', 'Node.js', 'Spring Boot', 'PostgreSQL'].map((technology) => (
+                  {['TypeScript', 'Next.js', 'React', 'Node.js', 'NestJS', 'PostgreSQL', 'Docker'].map((technology) => (
                     <span
                       key={technology}
                       className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 font-body text-xs font-semibold text-slate-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300"

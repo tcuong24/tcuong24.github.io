@@ -12,12 +12,13 @@ import { ProjectVideoModal } from './ProjectVideoModal';
 
 export const Projects: React.FC = () => {
   const { language } = useLanguage();
-  const [activeCategory, setActiveCategory] = useState<'All' | 'Fullstack' | 'Frontend' | 'Backend'>('All');
+  const availableCategories = ['All', ...Array.from(new Set(PORTFOLIO_DATA.projects.map((p) => p.category)))];
+  const [activeCategory, setActiveCategory] = useState<string>('All');
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   const [videoProject, setVideoProject] = useState<Project | null>(null);
   const [viewMode, setViewMode] = useState<'list' | 'grid'>('list');
 
-  const categories: ('All' | 'Fullstack' | 'Frontend' | 'Backend')[] = ['All', 'Fullstack', 'Frontend', 'Backend'];
+  const categories = availableCategories;
 
   const filteredProjects = activeCategory === 'All'
     ? PORTFOLIO_DATA.projects

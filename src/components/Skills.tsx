@@ -8,75 +8,89 @@ import { Container } from './ui/Container';
 import { SectionHeading } from './ui/SectionHeading';
 
 const SKILL_ICON_SLUGS: Record<string, string> = {
+  TypeScript: 'ts',
+  JavaScript: 'js',
+  'JavaScript (ES6+)': 'js',
+  Java: 'java',
+  HTML5: 'html',
+  CSS3: 'css',
+  'HTML5 & CSS3': 'html',
+  'React.js': 'react',
   ReactJS: 'react',
   'Next.js': 'nextjs',
-  TypeScript: 'ts',
-  'Tailwind CSS': 'tailwind',
-  'Ant Design': 'antd',
-  'Zustand / Redux': 'redux',
   'Node.js': 'nodejs',
-  'Express.js': 'express',
   NestJS: 'nestjs',
-  Java: 'java',
   'Spring Boot': 'spring',
   'Spring Cloud': 'spring',
-  'REST API': 'postman',
+  Jest: 'jest',
+  Playwright: 'playwright',
+  SonarQube: 'sonarqube',
   PostgreSQL: 'postgres',
   MySQL: 'mysql',
   MongoDB: 'mongodb',
   Redis: 'redis',
-  'Apache Kafka': 'kafka',
-  RabbitMQ: 'rabbitmq',
-  'Prisma ORM': 'prisma',
-  'JPA / Hibernate': 'hibernate',
-  'Git & GitHub': 'github',
+  'Socket.io': 'socketio',
+  'AWS EC2': 'aws',
   Docker: 'docker',
+  Linux: 'linux',
+  Nginx: 'nginx',
+  Git: 'git',
+  'Git & GitHub': 'github',
   'GitHub Actions (CI/CD)': 'githubactions',
+  Postman: 'postman',
   'Postman & Swagger': 'postman',
-  Playwright: 'playwright',
-  'Nylas API': 'gmail',
   'Gemini API': 'ai',
-  'Vercel, Render, Supabase': 'supabase',
+  'Prisma ORM': 'prisma',
+  JUnit: 'java',
 };
 
 const SKILL_DESCRIPTIONS: Record<string, { vi: string; en: string }> = {
-  ReactJS: { vi: 'Xây dựng giao diện theo component, quản lý state và tối ưu quá trình render cho ứng dụng tương tác.', en: 'Building component-driven interfaces, managing state, and optimizing rendering for interactive applications.' },
-  'Next.js': { vi: 'Phát triển ứng dụng React fullstack với routing, SSR, tối ưu SEO và hiệu năng tải trang.', en: 'Developing full-stack React applications with routing, SSR, SEO, and page-performance optimization.' },
-  TypeScript: { vi: 'Thiết kế kiểu dữ liệu rõ ràng, giảm lỗi runtime và giúp codebase lớn dễ bảo trì hơn.', en: 'Designing clear types, reducing runtime errors, and making larger codebases easier to maintain.' },
-  'Tailwind CSS': { vi: 'Xây dựng giao diện responsive nhanh, nhất quán và dễ mở rộng bằng utility classes.', en: 'Building responsive, consistent, and scalable interfaces efficiently with utility classes.' },
-  'Ant Design': { vi: 'Triển khai nhanh giao diện quản trị và form phức tạp bằng hệ thống component hoàn chỉnh.', en: 'Rapidly implementing admin interfaces and complex forms with a complete component system.' },
-  'Zustand / Redux': { vi: 'Quản lý state dùng chung, luồng dữ liệu và các trạng thái bất đồng bộ có thể dự đoán.', en: 'Managing shared state, data flows, and predictable asynchronous application states.' },
-  'Node.js': { vi: 'Xây dựng API và dịch vụ backend bất đồng bộ, phù hợp với ứng dụng thời gian thực.', en: 'Building asynchronous APIs and backend services suited to real-time applications.' },
-  'Express.js': { vi: 'Phát triển REST API gọn nhẹ với middleware, validation và xử lý lỗi tập trung.', en: 'Developing lightweight REST APIs with middleware, validation, and centralized error handling.' },
-  NestJS: { vi: 'Tổ chức backend theo module, dependency injection và kiến trúc dễ mở rộng, kiểm thử.', en: 'Structuring backends with modules, dependency injection, and scalable, testable architecture.' },
-  Java: { vi: 'Xây dựng logic nghiệp vụ hướng đối tượng, an toàn kiểu dữ liệu và có khả năng mở rộng.', en: 'Building object-oriented business logic with strong typing and scalability.' },
-  'Spring Boot': { vi: 'Phát triển microservice và REST API bảo mật với Spring Security, JPA và hệ sinh thái Spring.', en: 'Developing secure microservices and REST APIs with Spring Security, JPA, and the Spring ecosystem.' },
+  TypeScript: { vi: 'Thiết kế kiểu dữ liệu chặt chẽ, giảm lỗi runtime và bảo trì codebase lớn hiệu quả.', en: 'Strong typing, runtime error reduction, and scalable codebase maintenance.' },
+  JavaScript: { vi: 'Lập trình JavaScript hiện đại (ES6+), xử lý bất đồng bộ Async/Await và Event Loop.', en: 'Modern JavaScript (ES6+), Async/Await asynchronous flows, and Event Loop mastery.' },
+  'JavaScript (ES6+)': { vi: 'Lập trình JavaScript hiện đại với cú pháp ES6+, xử lý bất đồng bộ Async/Await và Event Loop.', en: 'Modern JavaScript programming with ES6+ syntax, Async/Await asynchronous flows, and Event Loop mastery.' },
+  Java: { vi: 'Xây dựng logic nghiệp vụ hướng đối tượng (OOP), an toàn kiểu dữ liệu và có khả năng mở rộng cao.', en: 'Object-oriented business logic (OOP) with strong typing and high scalability.' },
+  HTML5: { vi: 'Xây dựng cấu trúc web chuẩn ngữ nghĩa (semantic HTML), tối ưu SEO và tính tiếp cận (accessibility).', en: 'Semantic HTML web structures, SEO optimization, and web accessibility standards.' },
+  CSS3: { vi: 'Thiết kế giao diện responsive đa màn hình, Flexbox, CSS Grid và hiệu ứng chuyển động mượt mà.', en: 'Cross-device responsive design, Flexbox, CSS Grid, and fluid micro-interactions.' },
+  'HTML5 & CSS3': { vi: 'Xây dựng cấu trúc HTML ngữ nghĩa, responsive layout đa màn hình và CSS animations mượt mà.', en: 'Semantic HTML markup, cross-device responsive styling, and fluid CSS animations.' },
+  'React.js': { vi: 'Xây dựng giao diện hướng component, quản lý state và tối ưu re-render cho ứng dụng tương tác cao.', en: 'Component-driven UI, state management, and render performance optimization.' },
+  ReactJS: { vi: 'Xây dựng giao diện hướng component, quản lý state và tối ưu re-render cho ứng dụng tương tác cao.', en: 'Component-driven UI, state management, and render performance optimization.' },
+  'Next.js': { vi: 'Phát triển ứng dụng React fullstack với App Router, SSR, tối ưu SEO và hiệu năng tải trang.', en: 'Fullstack React development with App Router, SSR, SEO, and page-load optimization.' },
+  'Node.js': { vi: 'Xây dựng dịch vụ backend bất đồng bộ, RESTful API hiệu năng cao và xử lý I/O realtime.', en: 'Asynchronous backend services, high-throughput RESTful APIs, and realtime I/O.' },
+  NestJS: { vi: 'Tổ chức backend theo kiến trúc module, Dependency Injection, chuẩn hóa validation và dễ kiểm thử.', en: 'Enterprise modular backend architecture, Dependency Injection, validation, and testability.' },
+  'Spring Boot': { vi: 'Phát triển REST API và microservices bảo mật với Spring Security, JPA/Hibernate.', en: 'Developing secure REST APIs and microservices with Spring Security and JPA/Hibernate.' },
   'Spring Cloud': { vi: 'Xây dựng gateway, cấu hình và giao tiếp giữa các dịch vụ trong kiến trúc microservices.', en: 'Building gateways, configuration, and service-to-service communication for microservices.' },
-  'REST API': { vi: 'Thiết kế endpoint, status code, phân trang, xác thực và tài liệu API nhất quán.', en: 'Designing consistent endpoints, status codes, pagination, authentication, and API documentation.' },
-  PostgreSQL: { vi: 'Thiết kế dữ liệu quan hệ, index và truy vấn SQL tối ưu cho nghiệp vụ phức tạp.', en: 'Designing relational data, indexes, and optimized SQL queries for complex business logic.' },
-  MySQL: { vi: 'Xây dựng cơ sở dữ liệu quan hệ ổn định, chuẩn hóa schema và tối ưu truy vấn.', en: 'Building reliable relational databases with normalized schemas and optimized queries.' },
-  MongoDB: { vi: 'Lưu trữ dữ liệu tài liệu linh hoạt và thiết kế aggregation cho nhu cầu truy vấn thực tế.', en: 'Storing flexible document data and designing aggregations for practical query requirements.' },
-  Redis: { vi: 'Tăng tốc hệ thống bằng cache, session, rate limiting và dữ liệu có thời hạn.', en: 'Accelerating systems with caching, sessions, rate limiting, and expiring data.' },
-  'Apache Kafka': { vi: 'Xây dựng luồng xử lý bất đồng bộ, hướng sự kiện giữa các microservice.', en: 'Building asynchronous, event-driven processing flows between microservices.' },
-  RabbitMQ: { vi: 'Tổ chức hàng đợi thông điệp để xử lý tác vụ nền ổn định và tách rời dịch vụ.', en: 'Managing message queues for reliable background jobs and decoupled services.' },
-  'Prisma ORM': { vi: 'Truy cập database an toàn kiểu dữ liệu, quản lý migration và quan hệ dữ liệu rõ ràng.', en: 'Providing type-safe database access, migrations, and clear data relationships.' },
-  'JPA / Hibernate': { vi: 'Ánh xạ entity và quan hệ trong Java, quản lý transaction và tối ưu truy vấn ORM.', en: 'Mapping Java entities and relationships while managing transactions and ORM query performance.' },
+  Jest: { vi: 'Viết Unit Test backend, mock dependencies và đảm bảo độ tin cậy của mã nguồn.', en: 'Writing backend unit tests, mocking dependencies, and ensuring code reliability.' },
+  Playwright: { vi: 'Kiểm thử tự động hóa E2E toàn diện trên đa trình duyệt, mô phỏng luồng người dùng thực tế.', en: 'Automated end-to-end testing across multiple browsers, simulating real user workflows.' },
+  SonarQube: { vi: 'Kiểm soát chất lượng mã nguồn tĩnh, phát hiện lỗi bảo mật, code smells và thực thi Quality Gate.', en: 'Static code quality analysis, security vulnerability detection, code smells, and Quality Gate enforcement.' },
+  PostgreSQL: { vi: 'Thiết kế cơ sở dữ liệu quan hệ, đánh index và tối ưu hóa câu lệnh truy vấn phức tạp.', en: 'Relational database design, indexing, and complex SQL query optimization.' },
+  MySQL: { vi: 'Quản trị cơ sở dữ liệu quan hệ, chuẩn hóa dữ liệu và tối ưu hiệu năng truy vấn.', en: 'Relational database management, data normalization, and query performance optimization.' },
+  MongoDB: { vi: 'Lưu trữ dữ liệu NoSQL linh hoạt, tối ưu index và thiết kế aggregation pipeline.', en: 'Flexible NoSQL document storage, index optimization, and aggregation pipelines.' },
+  Redis: { vi: 'Bộ nhớ đệm In-memory cache tốc độ cao, quản lý session và giảm tải cho cơ sở dữ liệu.', en: 'High-speed in-memory caching, session management, and database load reduction.' },
+  'Socket.io': { vi: 'Giao tiếp hai chiều theo thời gian thực (real-time full-duplex) giữa client và server.', en: 'Real-time bidirectional full-duplex communication between client and server.' },
+  'AWS EC2': { vi: 'Cấu hình, bảo mật và triển khai ứng dụng trên máy chủ ảo đám mây Ubuntu AWS EC2.', en: 'Provisioning, securing, and deploying applications on Ubuntu AWS EC2 cloud instances.' },
+  Docker: { vi: 'Container hóa ứng dụng, xây dựng Dockerfile multi-stage và đồng bộ môi trường với Docker Compose.', en: 'Application containerization, multi-stage Dockerfiles, and Docker Compose orchestration.' },
+  Linux: { vi: 'Quản trị máy chủ Linux (Ubuntu), quản lý tiến trình, cấu hình bảo mật SSH và bash scripting.', en: 'Ubuntu Linux server administration, process management, SSH security, and shell scripting.' },
+  Nginx: { vi: 'Cấu hình Reverse Proxy, cân bằng tải, SSL/TLS termination và phục vụ static files hiệu năng cao.', en: 'Reverse proxy configuration, load balancing, SSL/TLS termination, and high-performance static serving.' },
+  Git: { vi: 'Quản lý phiên bản mã nguồn, quy trình Git Flow, branching, merging và giải quyết conflict.', en: 'Source version control, Git Flow branching strategies, merging, and conflict resolution.' },
   'Git & GitHub': { vi: 'Quản lý phiên bản, branch, pull request và phối hợp review code trong nhóm.', en: 'Managing versions, branches, pull requests, and collaborative code review workflows.' },
-  Docker: { vi: 'Đóng gói ứng dụng và dependency thành môi trường nhất quán từ development đến production.', en: 'Packaging applications and dependencies into consistent development and production environments.' },
-  'GitHub Actions (CI/CD)': { vi: 'Tự động hóa kiểm tra, build và triển khai ứng dụng sau mỗi thay đổi mã nguồn.', en: 'Automating tests, builds, and deployments after source-code changes.' },
+  'GitHub Actions (CI/CD)': { vi: 'Xây dựng pipeline CI/CD tự động hóa linting, chạy test suite và deploy lên cloud server.', en: 'Building automated CI/CD pipelines for linting, running test suites, and cloud deployment.' },
+  Postman: { vi: 'Thiết kế, kiểm thử, debug RESTful APIs và tự động hóa bộ test request.', en: 'Designing, testing, debugging RESTful APIs, and automating request collections.' },
   'Postman & Swagger': { vi: 'Kiểm thử endpoint và cung cấp tài liệu API rõ ràng cho frontend hoặc bên tích hợp.', en: 'Testing endpoints and providing clear API documentation for frontend and integration teams.' },
-  Playwright: { vi: 'Kiểm thử end-to-end luồng người dùng thật trên nhiều trình duyệt một cách tự động.', en: 'Automating end-to-end tests for real user flows across multiple browsers.' },
-  'Nylas API': { vi: 'Kết nối hộp thư, đồng bộ email và xử lý webhook theo thời gian thực.', en: 'Connecting mailboxes, synchronizing email, and processing real-time webhooks.' },
-  'Gemini API': { vi: 'Tích hợp AI để phân tích, tóm tắt và gợi ý nội dung theo ngữ cảnh.', en: 'Integrating AI for contextual analysis, summarization, and content suggestions.' },
-  'Vercel, Render, Supabase': { vi: 'Triển khai frontend, backend và database trên các nền tảng cloud hiện đại.', en: 'Deploying frontends, backends, and databases across modern cloud platforms.' },
+  'Gemini API': { vi: 'Tích hợp AI để phân tích dữ liệu, tóm tắt và đề xuất nội dung thông minh theo ngữ cảnh.', en: 'Integrating AI for data analysis, summarization, and smart contextual recommendations.' },
+  'Prisma ORM': { vi: 'Truy cập database type-safe, quản lý schema migration và ánh xạ quan hệ dữ liệu rõ ràng.', en: 'Type-safe database access, schema migrations, and clean relational modeling.' },
+  JUnit: { vi: 'Viết unit test cho tầng backend Java/Spring Boot, kiểm thử service logic và nâng cao độ tin cậy.', en: 'Writing backend unit tests for Java/Spring Boot, verifying service business logic.' },
 };
 
 const getSkillIconUrl = (name: string) =>
-  name === 'Ant Design'
-    ? 'https://cdn.simpleicons.org/antdesign/1677FF'
-    : name === 'Gemini API'
-      ? 'https://cdn.simpleicons.org/googlegemini/8E75B2'
-      : `https://skillicons.dev/icons?i=${SKILL_ICON_SLUGS[name] ?? 'codepen'}`;
+  name === 'SonarQube'
+    ? 'https://cdn.simpleicons.org/sonarqube/4E9BCD'
+    : name === 'Socket.io'
+      ? 'https://cdn.simpleicons.org/socketdotio/010101'
+      : name === 'Ant Design'
+        ? 'https://cdn.simpleicons.org/antdesign/1677FF'
+        : name === 'Gemini API'
+          ? 'https://cdn.simpleicons.org/googlegemini/8E75B2'
+          : `https://skillicons.dev/icons?i=${SKILL_ICON_SLUGS[name] ?? 'codepen'}`;
 
 interface SkillPanelProps {
   category: SkillCategory;
