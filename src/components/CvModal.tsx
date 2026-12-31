@@ -11,8 +11,8 @@ interface CvModalProps {
 
 export const CvModal: React.FC<CvModalProps> = ({ isOpen, onClose }) => {
   const { language } = useLanguage();
-  const cvPath = '/_Tran_Van_Cuong_CV_Fresher_FullStack.pdf';
-  const downloadFileName = 'Tran-Van-Cuong-Fullstack-Developer-CV.pdf';
+  const downloadFileName = 'TranVanCuong_CV_Ai_Automation.pdf';
+  const cvPath = '/' + downloadFileName;
 
   if (!isOpen) return null;
 
@@ -46,7 +46,7 @@ export const CvModal: React.FC<CvModalProps> = ({ isOpen, onClose }) => {
                   {language === 'vi' ? 'Curriculum Vitae — Trần Văn Cường' : 'Resume — Tran Van Cuong'}
                 </h3>
                 <span className="font-body text-xs font-semibold text-slate-500 dark:text-slate-400">
-                  Fullstack Developer Candidate
+                  Python Developer | Internal Systems & AI Automation
                 </span>
               </div>
             </div>
