@@ -289,7 +289,7 @@ Skilled in writing Unit Tests (Jest), E2E Automation Tests (Playwright), and enf
     },
     {
       id: "bot-voice",
-      title: "Bot Voice",
+      title: "AI Voice Studio",
       category: "Backend",
       image: "/project-bot-voice.svg",
       featured: true,
@@ -326,7 +326,7 @@ Skilled in writing Unit Tests (Jest), E2E Automation Tests (Playwright), and enf
     },
     {
       id: "gene-vid-thread",
-      title: "gene_vid_thread",
+      title: "Threads to Video",
       category: "Fullstack",
       image: "/project-gene-vid-thread.svg",
       featured: true,
@@ -416,18 +416,10 @@ Skilled in writing Unit Tests (Jest), E2E Automation Tests (Playwright), and enf
         en: "Full-time",
       },
       responsibilities: {
-        vi: [
-          "Phát triển và bảo trì các tính năng web full-stack, xây dựng giao diện responsive với React/Next.js và các dịch vụ backend mạnh mẽ với Node.js/RESTful APIs.",
-          "Thực hiện unit testing, debugging và tối ưu hóa mã nguồn nhằm nâng cao độ ổn định của hệ thống và giảm độ trễ API.",
-          "Phối hợp với đội ngũ Product/QA để làm rõ yêu cầu nghiệp vụ và tham gia review code để đảm bảo chất lượng mã nguồn.",
-        ],
-        en: [
-          "Developed and maintained full-stack web features, building responsive front-end interfaces with React/Next.js and robust backend services with Node.js/RESTful APIs.",
-          "Performed unit testing, debugging, and code optimization to enhance system stability and reduce API latency.",
-          "Collaborated with Product/QA to clarify requirements and participated in code reviews to ensure code quality.",
-        ],
+        vi: ["Phát triển FB Automator bằng FastAPI, PostgreSQL và Next.js để quản lý tài khoản, trang và nội dung.", "Tự động hóa lịch đăng bằng Selenium, kiểm tra log và theo dõi hoạt động qua WebSocket."],
+        en: ["Built FB Automator with FastAPI, PostgreSQL and Next.js to manage accounts, pages and content.", "Automated publishing with Selenium and monitored activity through logs and WebSocket updates."],
       },
-      techStack: ["React", "Next.js", "Node.js", "RESTful APIs", "Unit Testing", "Code Review"],
+      techStack: ["Python", "FastAPI", "PostgreSQL", "Next.js", "Selenium"],
       achievements: {
         vi: [
           "Tối ưu hiệu năng các dịch vụ backend, giảm thiểu độ trễ phản hồi API và đảm bảo chất lượng code qua quy trình review nghiêm ngặt.",
@@ -452,24 +444,11 @@ Skilled in writing Unit Tests (Jest), E2E Automation Tests (Playwright), and enf
         en: "Internship",
       },
       responsibilities: {
-        vi: [
-          "Xây dựng và bảo trì các tính năng frontend cho nền tảng học trực tuyến Prep4U, bao gồm tích hợp RESTful API và sửa lỗi.",
-          "Làm việc theo đặc tả kỹ thuật do Team Lead cung cấp để triển khai tính năng chuẩn xác, báo cáo tiến độ và sự cố rõ ràng trong các buổi standup.",
-        ],
-        en: [
-          "Built and maintained frontend features for Prep4U, an online learning platform, including RESTful API integration and bug fixes.",
-          "Worked with technical specs provided by the team lead to implement features accurately, and reported issues clearly during standups.",
-        ],
+        vi: ["Xây dựng REST API và xử lý nghiệp vụ cho Prep4U bằng Spring Boot.", "Viết kiểm thử với JUnit 5 và tìm nguyên nhân truy vấn cơ sở dữ liệu chậm."],
+        en: ["Built REST APIs and business logic for Prep4U with Spring Boot.", "Wrote JUnit 5 tests and investigated slow database queries."],
       },
-      techStack: ["React", "Next.js", "TypeScript", "RESTful APIs", "Git", "Agile/Scrum"],
-      achievements: {
-        vi: [
-          "Hoàn thành tốt các tính năng frontend trên nền tảng Prep4U và đảm bảo tích hợp API ổn định.",
-        ],
-        en: [
-          "Successfully delivered frontend features on the Prep4U platform with seamless API integration.",
-        ],
-      },
+      techStack: ["Java", "Spring Boot", "JUnit 5"],
+      achievements: { vi: [], en: [] },
     },
     {
       company: {

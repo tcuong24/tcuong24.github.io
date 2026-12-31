@@ -1,0 +1,69 @@
+body {
+  --paper:#fff; --ink:#151515; --sub:#626268; --line:#e6e6e7; --soft:#f4f4f5;
+  background:var(--paper); color:var(--ink);
+}
+.dark body { --paper:#0b0b0c; --ink:#fafafa; --sub:#b4b4bc; --line:#303034; --soft:#222225 }
+.folio,.dock {font: 15px/1.58 'Be Vietnam Pro',sans-serif;letter-spacing:-.025em}
+.folio {max-width:714px;margin:auto;padding:86px 24px 135px}
+.folio>section,.intro {margin-bottom:38px;scroll-margin-top:40px}
+.intro,.folio summary,.school,.dock,.actions,.tags {display:flex;align-items:center;gap:12px}
+.intro {gap:28px;justify-content:space-between}
+.intro img {width:120px;aspect-ratio:1;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+.intro p {font-size:18px;line-height:1.5;margin:12px 0 16px;text-wrap:pretty}
+.folio :is(h1,h2,h3) {font-family:Manrope,sans-serif;font-weight:800;line-height:1.2;letter-spacing:-.045em}
+.intro h1 {font-size:clamp(30px,5vw,46px)}
+.intro h1 span {font-size:.76em}
+.folio h2 {font-size:23px;margin-bottom:14px}
+.muted,.folio time,.folio li {color:var(--sub)}
+.folio button,.dock button,.folio summary {cursor:pointer}
+.folio summary::-webkit-details-marker {display:none}
+.folio summary,.school {padding:8px 0;list-style:none}
+.mark {
+  display:grid;place-items:center;border-radius:50%;width:46px;height:46px;
+  flex:none;background:white;border:1px solid #e4e4e7;
+}
+.mark::before {content:'';width:32px;height:32px;background:center / contain no-repeat}
+/* Keep the symbol from each horizontal wordmark beside the company name. */
+.mark[data-org="ADA Group"]::before {background-image:url('/logos/ada.png');background-size:100px auto;background-position:-1px -5px}
+.mark[data-org="Protean Studios"]::before {background-image:url('/logos/protean.jpg');background-size:120px auto;background-position:0 center}
+.mark[data-org="Unikgate"]::before {background-image:url('/logos/unikgate.png')}
+.mark[data-org="HaUI"]::before {background-image:url('/logos/haui.png');border-radius:5px}
+.folio strong {font-size:15px}
+.folio summary svg {display:inline;transition:transform .2s;color:var(--sub)}
+.folio details[open]>summary svg {transform:rotate(90deg)}
+.folio small {display:block;font-size:13px}
+.folio time {font-size:13px;white-space:nowrap}
+.folio ul {list-style:disc;padding:5px 10px 12px 74px;font-size:14px}
+.tags,.actions {gap:6px;flex-wrap:wrap}
+.tags span,.pill {display:inline-flex;align-items:center;gap:6px;border-radius:7px;padding:3px 9px;background:var(--ink);color:var(--paper);font-size:12px;font-weight:600}
+.pill {padding:6px 12px}
+.pill:hover {opacity:.8}
+.center {text-align:center;padding:32px 0 22px}
+.center h2 {font-size:36px;margin:12px 0}
+.cards {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.cards article {border:1px solid var(--line);border-radius:15px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 3px 9px #00000008}
+.cover img {width:100%;aspect-ratio:1.65;object-fit:cover}
+.copy {padding:15px;display:flex;flex-direction:column;flex:1;gap:12px;font-size:13px}
+.copy h3 {font-size:18px;text-align:left}
+.copy .tags {margin-top:auto}
+.copy .tags span {background:var(--soft);color:var(--ink);font-size:11px}
+.message>summary {justify-content:center;font-size:13px}
+.message>section {text-align:left}
+.dock {position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:30;border-radius:40px;gap:2px;padding:7px;border:1px solid var(--line);background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(16px);box-shadow:0 5px 24px #0002}
+.dock :is(a,button) {display:grid;place-items:center;width:clamp(30px,10vw,42px);aspect-ratio:1;border-radius:50%;transition:.18s;font-weight:bold;font-size:13px}
+.dock svg {width:20px;height:20px}
+.dock i {height:23px;width:1px;background:var(--line);margin:0 3px}
+.dock :is(a,button):hover {background:var(--soft);transform:translateY(-4px) scale(1.12)}
+@media(max-width:600px){
+  .folio {padding:46px 18px 105px;font-size:14px}
+  .intro {position:relative;display:block}
+  .intro img {position:absolute;right:0;top:0;width:72px}
+  .intro h1 {max-width:calc(100% - 80px);min-height:76px;text-wrap:balance}
+  .intro p {font-size:16px}
+  .cards {grid-template-columns:1fr}
+  .folio summary,.school {flex-wrap:wrap;gap:0 10px}
+  .folio .grow {width:calc(100% - 56px)}
+  .folio time {margin-left:56px;font-size:12px}
+  .dock {gap:0}
+  .center h2 {font-size:29px}
+}
