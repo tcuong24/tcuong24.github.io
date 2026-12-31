@@ -123,7 +123,7 @@ export const PORTFOLIO_DATA = {
       en: "Fresher Software Engineer with hands-on fullstack experience (Node.js, NestJS, Next.js, PostgreSQL) across the full SDLC — from requirement analysis and technical specification to coding, testing, and deployment. Skilled in writing Unit Tests (Jest), E2E Automation Tests (Playwright), and enforcing code quality via SonarQube/SonarCloud Quality Gate. Experienced in Docker containerization, AWS EC2 deployment, and Agile/Scrum workflows.",
     },
     stats: [
-      { number: "1+", label: { vi: "Dự án trọng điểm", en: "Core Projects" } },
+      { number: "4", label: { vi: "Dự án trọng điểm", en: "Core Projects" } },
       { number: "800+", label: { vi: "Điểm TOEIC (5/2026)", en: "TOEIC 800LR+" } },
       { number: "3", label: { vi: "Doanh nghiệp thực chiến", en: "Work Experiences" } },
     ],
@@ -281,11 +281,122 @@ Skilled in writing Unit Tests (Jest), E2E Automation Tests (Playwright), and enf
         "GitHub Actions",
       ],
       githubUrl: "https://github.com/tcuong24/CV-Online",
-      demoUrl: "https://cvision.io.vn",
+      demoUrl: "",
       status: {
-        vi: "Đã hoàn thành (Live Production)",
-        en: "Completed (Live Production)",
+        vi: "Mã nguồn trên GitHub",
+        en: "Source code on GitHub",
       },
+    },
+    {
+      id: "bot-voice",
+      title: "Bot Voice",
+      category: "Backend",
+      image: "/project-bot-voice.svg",
+      featured: true,
+      description: {
+        vi: "Ứng dụng tạo giọng nói từ văn bản với API FastAPI, giọng Việt và giọng đa ngôn ngữ, hỗ trợ tải âm thanh và phụ đề.",
+        en: "Text-to-speech app with a FastAPI backend, Vietnamese and multilingual voices, audio downloads, and subtitles.",
+      },
+      problem: {
+        vi: "Tạo nội dung giọng đọc từ văn bản và quản lý các bản âm thanh đã tạo trong một giao diện đơn giản.",
+        en: "Generate voice-over audio from text and manage previous recordings in one interface.",
+      },
+      role: {
+        vi: "Phát triển API, tích hợp công cụ TTS và giao diện web.",
+        en: "Developed the API, integrated TTS engines, and built the web interface.",
+      },
+      features: {
+        vi: [
+          "Tạo giọng nói từ văn bản với VieNeu TTS và Edge TTS.",
+          "Quản lý giọng tùy chỉnh, lịch sử tạo âm thanh và tệp phụ đề SRT.",
+        ],
+        en: [
+          "Generates speech from text with VieNeu TTS and Edge TTS.",
+          "Supports custom voices, audio history, and SRT subtitle files.",
+        ],
+      },
+      challenges: {
+        vi: "Quản lý tài nguyên mô hình TTS và các tệp âm thanh được tạo trên máy chủ.",
+        en: "Managing TTS model resources and generated audio files on the server.",
+      },
+      techStack: ["Python", "FastAPI", "VieNeu TTS", "Edge TTS", "HTML"],
+      githubUrl: "https://github.com/tcuong24/bot_voice",
+      demoUrl: "",
+      status: { vi: "Mã nguồn trên GitHub", en: "Source code on GitHub" },
+    },
+    {
+      id: "gene-vid-thread",
+      title: "gene_vid_thread",
+      category: "Fullstack",
+      image: "/project-gene-vid-thread.svg",
+      featured: true,
+      description: {
+        vi: "Pipeline biến bài viết Threads và bình luận thành video dọc có giọng đọc, timeline chỉnh sửa được và bản xem trước.",
+        en: "Pipeline that turns Threads posts and comments into vertical videos with narration, an editable timeline, and a preview.",
+      },
+      problem: {
+        vi: "Rút ngắn quy trình chuyển nội dung Threads thành video dọc, từ thu thập dữ liệu đến dựng và xuất video.",
+        en: "Streamline the process of turning Threads content into vertical videos, from collection to editing and rendering.",
+      },
+      role: {
+        vi: "Phát triển pipeline Python và giao diện cấu hình, xem trước video bằng React/Remotion.",
+        en: "Developed the Python pipeline and React/Remotion configuration and preview interface.",
+      },
+      features: {
+        vi: [
+          "Thu thập bài viết và bình luận, tạo giọng đọc và lưu dữ liệu vào timeline.json.",
+          "Xem trước và dựng video dọc bằng Remotion; thêm nền, meme và hiệu ứng âm thanh.",
+        ],
+        en: [
+          "Collects posts and comments, generates narration, and stores editing data in timeline.json.",
+          "Previews and renders vertical video with Remotion, including backgrounds, memes, and sound effects.",
+        ],
+      },
+      challenges: {
+        vi: "Đồng bộ dữ liệu, âm thanh và thời lượng cảnh giữa pipeline Python và Remotion.",
+        en: "Keeping content, audio, and scene timing in sync between the Python pipeline and Remotion.",
+      },
+      techStack: ["Python", "React", "TypeScript", "Remotion", "Edge TTS", "FFmpeg"],
+      githubUrl: "https://github.com/tcuong24/gene_vid_thread",
+      demoUrl: "",
+      status: { vi: "Mã nguồn trên GitHub", en: "Source code on GitHub" },
+    },
+    {
+      id: "prac4toeic",
+      title: "Prac4TOEIC",
+      category: "Fullstack",
+      image: "/project-prac4toeic.svg",
+      featured: true,
+      description: {
+        vi: "Nền tảng luyện thi TOEIC với backend Spring Boot, giao diện TypeScript và các dịch vụ xử lý bài thi, tìm kiếm, giọng nói.",
+        en: "TOEIC practice platform with a Spring Boot backend, TypeScript UI, and services for exam processing, search, and speech.",
+      },
+      problem: {
+        vi: "Cung cấp môi trường luyện đề TOEIC với dữ liệu bài thi, kết quả và hỗ trợ học tập trong cùng một ứng dụng.",
+        en: "Provide TOEIC practice, results, and learning support in one application.",
+      },
+      role: {
+        vi: "Phát triển hệ thống fullstack và tích hợp các dịch vụ dữ liệu, hàng đợi và giọng nói.",
+        en: "Developed the fullstack system and integrated data, messaging, and speech services.",
+      },
+      features: {
+        vi: [
+          "Backend Java/Spring Boot cùng PostgreSQL và Redis cho dữ liệu và trạng thái bài thi.",
+          "Tích hợp Kafka, Elasticsearch và dịch vụ giọng nói trong cấu hình Docker Compose.",
+        ],
+        en: [
+          "Java/Spring Boot backend with PostgreSQL and Redis for exam data and state.",
+          "Integrates Kafka, Elasticsearch, and a speech service through Docker Compose.",
+        ],
+      },
+      challenges: {
+        vi: "Phối hợp các dịch vụ ứng dụng, cơ sở dữ liệu, cache, hàng đợi và tìm kiếm.",
+        en: "Coordinating application, database, cache, messaging, and search services.",
+      },
+      techStack: ["Java", "Spring Boot", "TypeScript", "PostgreSQL", "Redis", "Kafka", "Elasticsearch", "Docker"],
+      githubUrl: "https://github.com/tcuong24/prac4toeic",
+      demoUrl: "",
+      status: { vi: "Mã nguồn trên GitHub", en: "Source code on GitHub" },
     },
   ] as Project[],
 

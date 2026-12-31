@@ -1,32 +1,23 @@
-# React + TypeScript + Vite
+# Tran Van Cuong — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal portfolio built with React, TypeScript, Vite, and Tailwind CSS. The site supports Vietnamese and English, light and dark themes, and project detail views.
 
-Currently, two official plugins are available:
+## Projects
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+| Project | Description | Source |
+| --- | --- | --- |
+| CV Online (CVision) | Online CV editor with PDF export | [GitHub](https://github.com/tcuong24/CV-Online) |
+| Bot Voice | Text-to-speech app with Vietnamese and multilingual voices | [GitHub](https://github.com/tcuong24/bot_voice) |
+| gene_vid_thread | Threads posts and comments to editable vertical videos | [GitHub](https://github.com/tcuong24/gene_vid_thread) |
+| Prac4TOEIC | TOEIC practice platform with a Spring Boot backend | [GitHub](https://github.com/tcuong24/prac4toeic) |
 
-## React Compiler
+Project descriptions in both languages are maintained in [`src/data/portfolioData.ts`](src/data/portfolioData.ts).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run locally
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm ci
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Open the local URL printed by Vite. Run `npm run build` to check the production bundle.

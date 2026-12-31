@@ -49,7 +49,9 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
       <div className={`flex flex-grow flex-col justify-between gap-5 p-5 md:p-6 ${isList ? 'lg:p-8' : ''}`}>
         <div className="space-y-2">
           <h3 className={`font-heading font-bold tracking-[-0.01em] text-slate-900 transition-colors group-hover:text-blue-600 dark:text-white dark:group-hover:text-blue-400 ${isList ? 'text-xl lg:text-2xl' : 'text-xl'}`}>
-            {project.title}
+            <a href={project.githubUrl} target="_blank" rel="noopener noreferrer">
+              {project.title}
+            </a>
           </h3>
           <p className={`font-body text-sm text-slate-600 dark:text-slate-400 ${isList ? 'leading-7' : 'line-clamp-2 leading-6'}`}>
             {project.description[language]}
@@ -96,15 +98,17 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
                   <span className="hidden sm:inline">{language === 'vi' ? 'Demo' : 'Demo'}</span>
                 </button>
               )}
-              <a
-                href={project.demoUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"
-                title="Live Demo"
-              >
-                <ExternalLink className="w-4 h-4" />
-              </a>
+              {project.demoUrl && (
+                <a
+                  href={project.demoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"
+                  title="Live Demo"
+                >
+                  <ExternalLink className="w-4 h-4" />
+                </a>
+              )}
               <a
                 href={project.githubUrl}
                 target="_blank"

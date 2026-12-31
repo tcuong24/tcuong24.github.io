@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Threads video project illustration">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#172554"/><stop offset="1" stop-color="#312e81"/></linearGradient></defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <text x="87" y="161" fill="#e0e7ff" font-family="Arial,sans-serif" font-size="31" font-weight="700">gene_vid_thread</text>
+  <text x="88" y="201" fill="#a5b4fc" font-family="Arial,sans-serif" font-size="19">Threads to vertical video</text>
+  <rect x="88" y="246" width="334" height="146" rx="18" fill="#1e1b4b" stroke="#818cf8" stroke-opacity=".55" stroke-width="2"/>
+  <rect x="117" y="278" width="215" height="11" rx="5" fill="#c7d2fe"/><rect x="117" y="306" width="268" height="9" rx="4" fill="#6366f1"/><rect x="117" y="333" width="185" height="9" rx="4" fill="#6366f1"/>
+  <path d="M454 320h72" fill="none" stroke="#a5b4fc" stroke-width="6" stroke-linecap="round"/><path d="m511 306 18 14-18 14" fill="none" stroke="#a5b4fc" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="563" y="87" width="154" height="308" rx="22" fill="#0f172a" stroke="#818cf8" stroke-width="3"/><rect x="577" y="110" width="126" height="226" rx="8" fill="#4338ca"/><circle cx="640" cy="223" r="32" fill="#c7d2fe"/><path d="M631 206v34l27-17z" fill="#4338ca"/><rect x="601" y="359" width="77" height="7" rx="3" fill="#818cf8"/>
+</svg>

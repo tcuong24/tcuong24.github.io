@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Prac4TOEIC project illustration">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0f172a"/><stop offset="1" stop-color="#064e3b"/></linearGradient></defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <text x="103" y="145" fill="#d1fae5" font-family="Arial,sans-serif" font-size="33" font-weight="700">Prac4TOEIC</text>
+  <text x="104" y="185" fill="#6ee7b7" font-family="Arial,sans-serif" font-size="19">Practice, review, improve</text>
+  <rect x="104" y="223" width="592" height="177" rx="21" fill="#052e2b" stroke="#34d399" stroke-opacity=".6" stroke-width="2"/>
+  <rect x="135" y="259" width="313" height="13" rx="6" fill="#a7f3d0"/><rect x="135" y="286" width="248" height="10" rx="5" fill="#10b981"/>
+  <circle cx="151" cy="345" r="14" fill="none" stroke="#34d399" stroke-width="3"/><circle cx="151" cy="345" r="6" fill="#34d399"/><rect x="181" y="339" width="155" height="11" rx="5" fill="#6ee7b7"/>
+  <circle cx="590" cy="313" r="59" fill="#059669"/><path d="m563 313 18 19 37-43" fill="none" stroke="white" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
